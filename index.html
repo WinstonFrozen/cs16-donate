@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zombie CS 1.6 | Донат</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#0b0b0b;
+    color:white;
+}
+
+header{
+    background:#151515;
+    padding:35px;
+    text-align:center;
+    border-bottom:2px solid #33ff66;
+}
+
+header h1{
+    font-size:55px;
+    color:#33ff66;
+}
+
+header p{
+    margin-top:10px;
+    color:#999;
+}
+
+.container{
+    width:1300px;
+    max-width:95%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#181818;
+    border:2px solid #222;
+    border-radius:18px;
+    padding:25px;
+    transition:0.3s;
+}
+
+.card:hover{
+    border-color:#33ff66;
+    transform:translateY(-5px);
+}
+
+.card h2{
+    text-align:center;
+    color:#33ff66;
+    margin-bottom:15px;
+    font-size:27px;
+}
+
+.price{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.features{
+    list-style:none;
+    margin-bottom:20px;
+}
+
+.features li{
+    margin-bottom:8px;
+    color:#d0d0d0;
+    font-size:15px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#101010;
+    border:1px solid #333;
+    color:white;
+    margin-bottom:15px;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#33ff66;
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#28d85a;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ZOMBIE CS 1.6</h1>
+    <p>Покупка игровых привилегий</p>
+</header>
+
+<div class="container">
+
+<!-- VIP 1 -->
+<div class="card">
+    <h2>ВИП 1 МЕСЯЦ</h2>
+    <div class="price">100₽</div>
+    <ul class="features">
+        <li>✔ 3 прыжка в воздухе</li>
+        <li>✔ Полная броня</li>
+        <li>✔ За убийство +10 аммо паков</li>
+        <li>✔ За инфекцию +1000 HP</li>
+        <li>✔ Префикс VIP в TAB</li>
+        <li>✔ В списке /vips</li>
+        <li>✔ VIP моделька + зомби класс</li>
+        <li>✔ Доступен топор HAMMER</li>
+        <li>✔ Иммунитет от бана</li>
+        <li>✔ Ник под пароль</li>
+        <li>✔ Резервный слот</li>
+    </ul>
+    <input type="text" id="nick1" placeholder="Введите ник">
+    <button onclick="buy('VIP_1_MONTH',100,'nick1')">Купить</button>
+</div>
+
+<!-- VIP 2 -->
+<div class="card">
+    <h2>ВИП 2 МЕСЯЦА</h2>
+    <div class="price">150₽</div>
+    <ul class="features">
+        <li>✔ 3 прыжка в воздухе</li>
+        <li>✔ Полная броня</li>
+        <li>✔ За убийство +10 аммо паков</li>
+        <li>✔ За инфекцию +1000 HP</li>
+        <li>✔ Префикс VIP в TAB</li>
+        <li>✔ В списке /vips</li>
+        <li>✔ VIP моделька + зомби класс</li>
+        <li>✔ Доступен топор HAMMER</li>
+        <li>✔ Иммунитет от бана</li>
+        <li>✔ Ник под пароль</li>
+        <li>✔ Резервный слот</li>
+    </ul>
+    <input type="text" id="nick2" placeholder="Введите ник">
+    <button onclick="buy('VIP_2_MONTH',150,'nick2')">Купить</button>
+</div>
+
+<!-- VIP FOREVER -->
+<div class="card">
+    <h2>ВИП НАВСЕГДА</h2>
+    <div class="price">900₽</div>
+    <ul class="features">
+        <li>✔ 3 прыжка в воздухе</li>
+        <li>✔ Полная броня</li>
+        <li>✔ За убийство +10 аммо паков</li>
+        <li>✔ За инфекцию +1000 HP</li>
+        <li>✔ Префикс VIP в TAB</li>
+        <li>✔ В списке /vips</li>
+        <li>✔ VIP моделька + зомби класс</li>
+        <li>✔ Доступен топор HAMMER</li>
+        <li>✔ Иммунитет от бана</li>
+        <li>✔ Ник под пароль</li>
+        <li>✔ Резервный слот</li>
+    </ul>
+    <input type="text" id="nick3" placeholder="Введите ник">
+    <button onclick="buy('VIP_FOREVER',900,'nick3')">Купить</button>
+</div>
+
+<!-- ADMIN VIP 1 -->
+<div class="card">
+    <h2>АДМИН + VIP 1 МЕС.</h2>
+    <div class="price">300₽</div>
+    <ul class="features">
+        <li>✔ 3 прыжка в воздухе</li>
+        <li>✔ Полная броня</li>
+        <li>✔ За убийство +10 аммо паков</li>
+        <li>✔ За инфекцию +1000 HP</li>
+        <li>✔ Префикс VIP в TAB</li>
+        <li>✔ В списке /vips</li>
+        <li>✔ VIP моделька + зомби класс</li>
+        <li>✔ Доступен топор HAMMER</li>
+        <li>✔ Доступ к AMXMODMENU</li>
+        <li>✔ Иммунитет от бана</li>
+        <li>✔ Ник под пароль</li>
+        <li>✔ Резервный слот</li>
+    </ul>
+    <input type="text" id="nick4" placeholder="Введите ник">
+    <button onclick="buy('ADMIN_VIP_1',300,'nick4')">Купить</button>
+</div>
+
+<!-- ADMIN VIP 2 -->
+<div class="card">
+    <h2>АДМИН + VIP 2 МЕС.</h2>
+    <div class="price">500₽</div>
+    <ul class="features">
+        <li>✔ 3 прыжка в воздухе</li>
+        <li>✔ Полная броня</li>
+        <li>✔ За убийство +10 аммо паков</li>
+        <li>✔ За инфекцию +1000 HP</li>
+        <li>✔ Префикс VIP в TAB</li>
+        <li>✔ В списке /vips</li>
+        <li>✔ VIP моделька + зомби класс</li>
+        <li>✔ Доступен топор HAMMER</li>
+        <li>✔ Доступ к AMXMODMENU</li>
+        <li>✔ Иммунитет от бана</li>
+        <li>✔ Ник под пароль</li>
+        <li>✔ Резервный слот</li>
+    </ul>
+    <input type="text" id="nick5" placeholder="Введите ник">
+    <button onclick="buy('ADMIN_VIP_2',500,'nick5')">Купить</button>
+</div>
+
+<!-- ADMIN VIP FOREVER -->
+<div class="card">
+    <h2>АДМИН + VIP НАВСЕГДА</h2>
+    <div class="price">1500₽</div>
+    <ul class="features">
+        <li>✔ 3 прыжка в воздухе</li>
+        <li>✔ Полная броня</li>
+        <li>✔ За убийство +10 аммо паков</li>
+        <li>✔ За инфекцию +1000 HP</li>
+        <li>✔ Префикс VIP в TAB</li>
+        <li>✔ В списке /vips</li>
+        <li>✔ VIP моделька + зомби класс</li>
+        <li>✔ Доступен топор HAMMER</li>
+        <li>✔ Доступ к AMXMODMENU</li>
+        <li>✔ Иммунитет от бана</li>
+        <li>✔ Ник под пароль</li>
+        <li>✔ Резервный слот</li>
+    </ul>
+    <input type="text" id="nick6" placeholder="Введите ник">
+    <button onclick="buy('ADMIN_VIP_FOREVER',1500,'nick6')">Купить</button>
+</div>
+
+<!-- FULL 1 -->
+<div class="card">
+    <h2>FULL 1 МЕСЯЦ</h2>
+    <div class="price">500₽</div>
+    <ul class="features">
+        <li>✔ Меню паков</li>
+        <li>✔ 3 прыжка в воздухе</li>
+        <li>✔ Полная броня</li>
+        <li>✔ За убийство +10 аммо паков</li>
+        <li>✔ За инфекцию +1000 HP</li>
+        <li>✔ Префикс VIP в TAB</li>
+        <li>✔ В списке /vips</li>
+        <li>✔ VIP моделька + зомби класс</li>
+        <li>✔ Доступен топор HAMMER</li>
+        <li>✔ Иммунитет от бана</li>
+        <li>✔ Ник под пароль</li>
+        <li>✔ Резервный слот</li>
+        <li>✔ Доступ к AMXMODMENU </li>
+    </ul>
+    <input type="text" id="nick7" placeholder="Введите ник">
+    <button onclick="buy('FULL_1_MONTH',500,'nick7')">Купить</button>
+</div>
+
+<!-- FULL 2 -->
+<div class="card">
+    <h2>FULL 2 МЕСЯЦА</h2>
+    <div class="price">750₽</div>
+    <ul class="features">
+        <li>✔ Меню паков</li>
+        <li>✔ 3 прыжка в воздухе</li>
+        <li>✔ Полная броня</li>
+        <li>✔ За убийство +10 аммо паков</li>
+        <li>✔ За инфекцию +1000 HP</li>
+        <li>✔ Префикс VIP в TAB</li>
+        <li>✔ В списке /vips</li>
+        <li>✔ VIP моделька + зомби класс</li>
+        <li>✔ Доступен топор HAMMER</li>
+        <li>✔ Иммунитет от бана</li>
+        <li>✔ Ник под пароль</li>
+        <li>✔ Резервный слот</li>
+        <li>✔ Доступ к AMXMODMENU </li>
+    </ul>
+    <input type="text" id="nick8" placeholder="Введите ник">
+    <button onclick="buy('FULL_2_MONTH',750,'nick8')">Купить</button>
+</div>
+
+<!-- FULL FOREVER -->
+<div class="card">
+    <h2>FULL НАВСЕГДА</h2>
+    <div class="price">2000₽</div>
+    <ul class="features">
+        <li>✔ Меню паков</li>
+        <li>✔ 3 прыжка в воздухе</li>
+        <li>✔ Полная броня</li>
+        <li>✔ За убийство +10 аммо паков</li>
+        <li>✔ За инфекцию +1000 HP</li>
+        <li>✔ Префикс VIP в TAB</li>
+        <li>✔ В списке /vips</li>
+        <li>✔ VIP моделька + зомби класс</li>
+        <li>✔ Доступен топор HAMMER</li>
+        <li>✔ Иммунитет от бана</li>
+        <li>✔ Ник под пароль</li>
+        <li>✔ Резервный слот</li>
+        <li>✔ Доступ к AMXMODMENU </li>
+    </ul>
+    <input type="text" id="nick9" placeholder="Введите ник">
+    <button onclick="buy('FULL_FOREVER',2000,'nick9')">Купить</button>
+</div>
+
+</div>
+
+<footer>
+    © 2026 Zombie CS 1.6
+</footer>
+
+<script>
+function buy(product, price, nickId){
+    let nick = document.getElementById(nickId).value;
+
+    if(nick === ""){
+        alert("Введите ник");
+        return;
+    }
+
+    window.location.href =
+    "https://pay.freekassa.ru/?oa=" + price +
+    "&currency=RUB&o=" + product + "_" + nick;
+}
+</script>
+
+</body>
+</html>
